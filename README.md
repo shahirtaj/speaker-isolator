@@ -1,6 +1,6 @@
 # Speaker Isolator API
 
-Forked from AayushGupta16/speaker-isolator-api; API rewritten by Shahir Taj.
+Forked from [AayushGupta16/speaker-isolator-api](https://github.com/AayushGupta16/speaker-isolator-api); API rewritten by Shahir Taj.
 
 This tool allows you to isolate speakers from a YouTube video using AssemblyAI's Speaker Diarization API.
 
